@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | ShopEase</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="index.html">🛍️ ShopEase</a><nav><a href="index.html" class=on>Home</a><a href="products.html">Products</a><a href="index.html#categories">Categories</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="cart.html">Cart (<span id="count">0</span>)</a></nav><button id="theme" class="ghost">Dark mode</button></header>
+<main>
+<section class="hero"><div><h1>Everyday things, fair prices.</h1><p>Shoes, gadgets and clothes picked for students.</p><button id="shop">Shop Now</button></div><img src="images/bag.svg" alt="Handbag"></section><h2 id="featured">Featured Products</h2><div class="grid"><article class="card" data-id="sneakers" data-name="Casual Sneakers" data-price="1299" data-cat="Footwear" data-desc="Light everyday shoes."><img src="images/sneakers.svg" alt="Casual Sneakers"><h3>Casual Sneakers</h3><p>Light everyday shoes.</p><strong>₹1299</strong><div><button class="view ghost">View Details</button> <button class="add">Add to Cart</button></div></article><article class="card" data-id="watch" data-name="Smart Watch" data-price="2999" data-cat="Electronics" data-desc="Tracks steps and calls."><img src="images/watch.svg" alt="Smart Watch"><h3>Smart Watch</h3><p>Tracks steps and calls.</p><strong>₹2999</strong><div><button class="view ghost">View Details</button> <button class="add">Add to Cart</button></div></article><article class="card" data-id="bag" data-name="Stylish Handbag" data-price="1899" data-cat="Accessories" data-desc="Roomy tote with zip."><img src="images/bag.svg" alt="Stylish Handbag"><h3>Stylish Handbag</h3><p>Roomy tote with zip.</p><strong>₹1899</strong><div><button class="view ghost">View Details</button> <button class="add">Add to Cart</button></div></article><article class="card" data-id="phones" data-name="Headphones" data-price="2499" data-cat="Electronics" data-desc="Wireless, long battery."><img src="images/phones.svg" alt="Headphones"><h3>Headphones</h3><p>Wireless, long battery.</p><strong>₹2499</strong><div><button class="view ghost">View Details</button> <button class="add">Add to Cart</button></div></article></div><h2 id="categories">Categories</h2><div class="grid"><a class="card" href="products.html?cat=Electronics"><h3>Electronics</h3></a><a class="card" href="products.html?cat=Clothing"><h3>Clothing</h3></a><a class="card" href="products.html?cat=Accessories"><h3>Accessories</h3></a><a class="card" href="products.html?cat=Footwear"><h3>Footwear</h3></a></div>
+</main>
+<footer><p>© 2026 ShopEase</p><p><a href="https://instagram.com">Instagram</a> <a href="https://facebook.com">Facebook</a> <a href="https://x.com">X</a></p></footer>
+<p id="toast" role="status"></p>
+<dialog id="popup"></dialog>
+<script src="script.js"></script>
+</body>
+</html>
