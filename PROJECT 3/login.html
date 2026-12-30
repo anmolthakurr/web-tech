@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GCET Jammu - Student Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+<button type="button" id="theme-toggle" class="floating">Dark</button>
+<main class="login-box">
+    <img class="logo" src="IMAGES/1000074567.jpg" alt="GCET Jammu Logo">
+    <h1>GOVT. COLLEGE OF ENGINEERING<br>AND TECHNOLOGY, JAMMU</h1>
+    <p>(Autonomous College)</p>
+    <div class="login-card">
+        <h2>Student Login</h2>
+        <label class="input-row"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/></svg><input type="text" id="username" placeholder="Roll Number / Email" aria-label="Roll Number or Email"></label>
+        <label class="input-row"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 018 0v4"/></svg><input type="password" id="password" placeholder="Password" aria-label="Password"><button type="button" id="toggle-password" aria-label="Show password"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></button></label>
+        <p id="login-message" class="error-text" role="alert"></p>
+        <div class="login-options"><label><input type="checkbox" id="remember"> Remember Me</label><a href="#" data-note="Please contact the college office to reset your password.">Forgot Password?</a></div>
+        <button type="button" class="button wide" id="loginBtn">Login</button>
+        <div class="or">OR</div>
+        <button type="button" class="email-button" data-note="College email sign-in needs a server. It is not connected in this project."><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg> Login with College Email</button>
+    </div>
+    <a class="back" href="index.html">← Back to website</a>
+</main>
+<script src="js/script.js"></script>
+<script src="js/students.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

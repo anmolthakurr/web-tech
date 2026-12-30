@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GCET Jammu - Student Admission</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+<header class="site-header">
+    <a class="brand" href="index.html"><img class="logo" src="IMAGES/1000074567.jpg" alt="GCET Jammu Logo">
+        <span><strong>GOVT. COLLEGE OF ENGINEERING AND TECHNOLOGY, JAMMU</strong><small>(Autonomous College)</small></span>
+    </a>
+    <form class="search" id="site-search">
+        <input type="search" placeholder="Search..." aria-label="Search pages">
+        <button type="submit" aria-label="Search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg></button>
+    </form>
+</header>
+<button type="button" id="nav-toggle" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Menu</button>
+<nav class="site-nav">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="academics.html">Academics</a>
+<a href="admission.html" class="active">Admissions</a>
+<div class="dropdown"><a href="students.html">Students ▾</a>
+<div class="dropdown-menu"><a href="students.html">Student Corner</a><a href="login.html">Student Portal</a><a href="notices.html">Notice Board</a></div></div>
+<a href="faculty.html">Faculty</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+<a class="login-link" href="login.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/></svg> Student Login</a>
+<button type="button" id="theme-toggle">Dark</button>
+</nav>
+<main>
+<section class="page">
+<h2 class="page-title">Student Admission Form</h2>
+<form class="admission-form" id="admission-form" action="process_admission.php" method="post" novalidate>
+<div class=""><label for="name">Full Name *</label><input type="text" id="name" name="name" placeholder="Enter your name" required><small class="error" id="name-error"></small></div>
+<div class=""><label for="email">Email *</label><input type="email" id="email" name="email" placeholder="Enter your email" required><small class="error" id="email-error"></small></div>
+<div class=""><label for="roll">Roll Number *</label><input type="text" id="roll" name="roll" placeholder="e.g. 22CSE101" maxlength="20" required><small class="error" id="roll-error"></small></div>
+<div class=""><label for="dob">Date of Birth *</label><input type="date" id="dob" name="dob" required><small class="error" id="dob-error"></small></div>
+<div class=""><label for="mobile">Mobile Number *</label><input type="tel" id="mobile" name="mobile" placeholder="10-digit mobile number" maxlength="10" required><small class="error" id="mobile-error"></small></div>
+<div class="choices"><span class="field-label">Gender *</span><label><input type="radio" name="gender" value="male"> Male</label><label><input type="radio" name="gender" value="female"> Female</label><label><input type="radio" name="gender" value="other"> Other</label><small class="error" id="gender-error"></small></div>
+<div class=""><label for="course">Course Applied For *</label><select id="course" name="course" required><option value="">-- Select Course --</option><option value="cse">B.Tech Computer Science Engineering</option><option value="ece">B.Tech Electronics and Communication</option><option value="ee">B.Tech Electrical Engineering</option><option value="civil">B.Tech Civil Engineering</option><option value="me">B.Tech Mechanical Engineering</option></select><small class="error" id="course-error"></small></div>
+<div class="choices full"><span class="field-label">Hobbies</span><label><input type="checkbox" name="hobbies[]" value="reading"> Reading</label><label><input type="checkbox" name="hobbies[]" value="sports"> Sports</label><label><input type="checkbox" name="hobbies[]" value="coding"> Coding</label><label><input type="checkbox" name="hobbies[]" value="music"> Music</label><label><input type="checkbox" name="hobbies[]" value="photography"> Photography</label></div>
+<div class="full"><label for="address">Full Address *</label><textarea id="address" name="address" rows="5" placeholder="Enter your address" required></textarea><small class="error" id="address-error"></small></div>
+<div class="form-buttons"><input type="submit" value="Submit"><input type="reset" value="Reset"></div>
+<p class="form-message full" id="form-status" role="status"></p>
+</form>
+<p><a href="admin_login.php">Admin: manage admission records</a></p>
+</section>
+</main>
+<footer>
+    <h3>Govt. College of Engineering and Technology, Jammu</h3>
+    <p>© 2026 GCET Jammu. All Rights Reserved.</p>
+    <p>College Website | Web Technology Project</p>
+</footer>
+<script src="js/script.js"></script>
+<script src="js/validation.js"></script>
+</body>
+</html>

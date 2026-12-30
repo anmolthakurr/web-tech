@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="portal-page">
+<header class="portal-header">
+    <button type="button" id="menu-toggle" aria-label="Toggle menu"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <img class="logo" src="IMAGES/1000074567.jpg" alt="GCET Jammu Logo">
+    <div class="portal-title"><strong>GCET Jammu</strong><span>Student Portal</span></div>
+    <button type="button" id="theme-toggle">Dark</button>
+    <a class="bell" href="notices.html" aria-label="Notices"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17v-6a6 6 0 0112 0v6l2 2H4zM10 21h4"/></svg></a>
+    <a class="user-chip" href="profile.html"><img class="avatar" alt=""><span><strong><span data-field="name"></span></strong><small>Roll No. <span data-field="roll"></span></small></span></a>
+    <button type="button" class="logout header-logout">Logout</button>
+</header>
+<div class="portal">
+<aside class="sidebar">
+<a href="student-portal.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg><span>Dashboard</span></a>
+<a href="profile.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/></svg><span>My Profile</span></a>
+<a href="courses.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v16H4zM13 4h7v16h-7z"/></svg><span>My Courses</span></a>
+<a href="marks.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M3 21h18"/></svg><span>My Marks</span></a>
+<a href="results.html" class="active"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"/></svg><span>My Results</span></a>
+<a href="notices.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17v-6a6 6 0 0112 0v6l2 2H4zM10 21h4"/></svg><span>Notice Board</span></a>
+<a href="settings.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><span>Settings</span></a>
+<a href="login.html" class="logout"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4H4v16h6M14 8l4 4-4 4M18 12H9"/></svg><span>Logout</span></a>
+</aside>
+<main class="portal-main">
+<h1>Semester Results</h1>
+<div id="result-list"></div><section class="panel"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M3 21h18"/></svg> CGPA Summary</h2><table class="info-table"><tr><th>Total Semesters</th><td><span data-field="semesters"></span></td></tr><tr><th>Current CGPA</th><td><span data-field="cgpa"></span></td></tr><tr><th>Overall Percentage</th><td><span data-field="overall"></span></td></tr></table></section>
+</main>
+</div>
+<script src="js/script.js"></script>
+<script src="js/students.js"></script>
+<script src="js/portal.js"></script>
+</body>
+</html>

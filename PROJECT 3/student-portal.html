@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="portal-page">
+<header class="portal-header">
+    <button type="button" id="menu-toggle" aria-label="Toggle menu"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <img class="logo" src="IMAGES/1000074567.jpg" alt="GCET Jammu Logo">
+    <div class="portal-title"><strong>GCET Jammu</strong><span>Student Portal</span></div>
+    <button type="button" id="theme-toggle">Dark</button>
+    <a class="bell" href="notices.html" aria-label="Notices"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17v-6a6 6 0 0112 0v6l2 2H4zM10 21h4"/></svg></a>
+    <a class="user-chip" href="profile.html"><img class="avatar" alt=""><span><strong><span data-field="name"></span></strong><small>Roll No. <span data-field="roll"></span></small></span></a>
+    <button type="button" class="logout header-logout">Logout</button>
+</header>
+<div class="portal">
+<aside class="sidebar">
+<a href="student-portal.html" class="active"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg><span>Dashboard</span></a>
+<a href="profile.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/></svg><span>My Profile</span></a>
+<a href="courses.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v16H4zM13 4h7v16h-7z"/></svg><span>My Courses</span></a>
+<a href="marks.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M3 21h18"/></svg><span>My Marks</span></a>
+<a href="results.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"/></svg><span>My Results</span></a>
+<a href="notices.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17v-6a6 6 0 0112 0v6l2 2H4zM10 21h4"/></svg><span>Notice Board</span></a>
+<a href="settings.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><span>Settings</span></a>
+<a href="login.html" class="logout"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4H4v16h6M14 8l4 4-4 4M18 12H9"/></svg><span>Logout</span></a>
+</aside>
+<main class="portal-main">
+<div id="welcome-popup" role="status" hidden></div>
+<h1>Welcome, <span data-field="firstName"></span>! 👋</h1>
+<p class="muted">Roll No: <span data-field="roll"></span> | Branch: <span data-field="branch"></span> | Semester: <span data-field="semester"></span></p>
+<div class="stats"><div class="stat red"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v16H4zM13 4h7v16h-7z"/></svg><span>Total Courses</span><strong><span data-field="courseCount"></span></strong></div><div class="stat blue"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M3 21h18"/></svg><span>Average Marks</span><strong><span data-field="percent"></span></strong></div><div class="stat yellow"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.7 6.3.8-4.6 4.3 1.2 6.2-5.6-3.1L6.4 20l1.2-6.2L3 9.5l6.3-.8z"/></svg><span>SGPA</span><strong><span data-field="sgpa"></span></strong></div><div class="stat green"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 15l3 2 5-4"/></svg><span>Attendance</span><strong><span data-field="attendance"></span></strong></div></div>
+<div class="two-col">
+<section class="panel"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/></svg> Personal Information</h2><table class="info-table"><tr><th>Name</th><td><span data-field="name"></span></td></tr><tr><th>Roll No.</th><td><span data-field="roll"></span></td></tr><tr><th>Branch</th><td><span data-field="branch"></span></td></tr><tr><th>Semester</th><td><span data-field="semester"></span></td></tr><tr><th>Email</th><td><span data-field="email"></span></td></tr><tr><th>Phone</th><td><span data-field="phone"></span></td></tr></table>
+<a class="button" href="profile.html">View Full Profile</a></section>
+<section class="panel"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17v-6a6 6 0 0112 0v6l2 2H4zM10 21h4"/></svg> Recent Notices <a href="notices.html">View All</a></h2><ul class="timeline"><li><strong>Mid Term Examination Schedule</strong><small>10 Sep 2026</small></li><li><strong>Project Submission Guidelines</strong><small>05 Sep 2026</small></li><li><strong>Holiday Notice</strong><small>01 Sep 2026</small></li><li><strong>Placement Drive Registration</strong><small>28 Aug 2026</small></li></ul></section>
+</div>
+<section class="panel spaced"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M3 21h18"/></svg> Marks Calculator</h2>
+<div class="calc-grid"><div><label for="s1">Subject 1</label><input type="number" class="calc-input" id="s1" min="0" max="100" placeholder="0 - 100"></div><div><label for="s2">Subject 2</label><input type="number" class="calc-input" id="s2" min="0" max="100" placeholder="0 - 100"></div><div><label for="s3">Subject 3</label><input type="number" class="calc-input" id="s3" min="0" max="100" placeholder="0 - 100"></div><div><label for="s4">Subject 4</label><input type="number" class="calc-input" id="s4" min="0" max="100" placeholder="0 - 100"></div><div><label for="s5">Subject 5</label><input type="number" class="calc-input" id="s5" min="0" max="100" placeholder="0 - 100"></div></div>
+<button type="button" class="button" id="calc-button">Calculate</button> <button type="button" class="button grey" id="calc-clear">Clear</button>
+<p id="calc-result" role="status"></p></section>
+<section class="panel spaced"><h2>Browser Storage Used Here</h2>
+<div class="table-wrap"><table><tr><th></th><th>sessionStorage</th><th>localStorage</th></tr>
+<tr><th>Stores</th><td>Logged-in student's details</td><td>Light/Dark choice, remembered roll number</td></tr>
+<tr><th>Lasts</th><td>Until the tab is closed or you logout</td><td>Even after the browser is closed</td></tr></table></div></section>
+</main>
+</div>
+<script src="js/script.js"></script>
+<script src="js/students.js"></script>
+<script src="js/portal.js"></script>
+<script src="js/calculator.js"></script>
+</body>
+</html>

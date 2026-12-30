@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GCET Jammu - Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+<header class="site-header">
+    <a class="brand" href="index.html"><img class="logo" src="IMAGES/1000074567.jpg" alt="GCET Jammu Logo">
+        <span><strong>GOVT. COLLEGE OF ENGINEERING AND TECHNOLOGY, JAMMU</strong><small>(Autonomous College)</small></span>
+    </a>
+    <form class="search" id="site-search">
+        <input type="search" placeholder="Search..." aria-label="Search pages">
+        <button type="submit" aria-label="Search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg></button>
+    </form>
+</header>
+<button type="button" id="nav-toggle" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> Menu</button>
+<nav class="site-nav">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="academics.html">Academics</a>
+<a href="admission.html">Admissions</a>
+<div class="dropdown"><a href="students.html">Students ▾</a>
+<div class="dropdown-menu"><a href="students.html">Student Corner</a><a href="login.html">Student Portal</a><a href="notices.html">Notice Board</a></div></div>
+<a href="faculty.html">Faculty</a>
+<a href="gallery.html" class="active">Gallery</a>
+<a href="contact.html">Contact</a>
+<a class="login-link" href="login.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/></svg> Student Login</a>
+<button type="button" id="theme-toggle">Dark</button>
+</nav>
+<main>
+<section class="page">
+<h2 class="page-title">Photo Gallery</h2>
+<div class="gallery"><figure><img src="IMAGES/1000074569.jpg" alt="College"><figcaption>College</figcaption></figure><figure><img src="IMAGES/1000074568.jpg" alt="Admin Block"><figcaption>Admin Block</figcaption></figure><figure><img src="IMAGES/gallery4.jpg" alt="Boys Hostel"><figcaption>Boys Hostel</figcaption></figure><figure><img src="IMAGES/gallery6.jpg" alt="Lecture Halls"><figcaption>Lecture Halls</figcaption></figure><figure><img src="IMAGES/INDUCTION PROG 3.jpeg" alt="Induction Program"><figcaption>Induction Program</figcaption></figure><figure><img src="IMAGES/NSS PHOTO.jpeg" alt="NSS Activity"><figcaption>NSS Activity</figcaption></figure></div><p class="muted">Click a photo to view it larger.</p>
+</section>
+<div id="lightbox" hidden>
+    <button type="button" id="lightbox-close" aria-label="Close">×</button>
+    <button type="button" id="lightbox-prev" aria-label="Previous photo">‹</button>
+    <figure><img id="lightbox-image" src="" alt=""><figcaption id="lightbox-caption"></figcaption></figure>
+    <button type="button" id="lightbox-next" aria-label="Next photo">›</button>
+</div>
+</main>
+<footer>
+    <h3>Govt. College of Engineering and Technology, Jammu</h3>
+    <p>© 2026 GCET Jammu. All Rights Reserved.</p>
+    <p>College Website | Web Technology Project</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
